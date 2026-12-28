@@ -17,7 +17,7 @@ int main() {
   }
 
   float mean = (float)sum / i;
-
+ 
   printf("\n The sum of all elements in the array is: %d\n", sum);
   printf("\n The mean of all elements in the array is: %.2f\n", mean);
   return 0;
